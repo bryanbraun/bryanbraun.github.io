@@ -1,3 +1,8 @@
+- name: "Roku Pixel Scenery"
+  desc: "A Roku screensaver with animated night-time scenery, ported from <a href='https://ascii.rest'>ascii.rest</a>"
+  url: https://channelstore.roku.com/details/92aa889a6d6e54a7c602730582b727e0:48bac6ed3a52b55ddf7f2a1afc2bbfa4/pixel-scenery
+  image: /assets/images/roku-pixel-scenery.png
+
 - name: "Let's Get Creative"
   desc: "A collection of high-quality, free, online creativity tools."
   url: https://bryanbraun.github.io/lets-get-creative

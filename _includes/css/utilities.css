@@ -60,3 +60,12 @@
 .big-text {
   font-size: 20px;
 }
+
+/* Allow a container to break out of the fixed article width to provide
+   a larger width for content like images and tables. Is responsive. */
+.breakout {
+  --breakout-amount: 50%;
+  width: clamp(10px, 100vw, calc(var(--content-max-width) + var(--breakout-amount)));
+  margin-left: 50%;
+  transform: translateX(-50%);
+}

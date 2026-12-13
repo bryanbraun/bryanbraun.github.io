@@ -6,7 +6,7 @@ related: [
 ]
 ---
 
-These mornings I often wake up and go for a run. I wear my BYU T-shirt and make sure to smile and wave to everyone else on the trail, so they can learn how friendly Mormons are.
+These mornings I often wake up and go for a run. I wear my BYU T-shirt and make sure to smile and wave to everyone else on the trail, so they can see how friendly Mormons are.
 
 I get home, shower, and hop on my bike. I ride 5 miles through city streets on my way to work so the other drivers can learn how to share the roads with bicyclers. Maybe some of them learn that bicycle commuting is an option, and that Dayton's a fine city to bike to work in.
 
