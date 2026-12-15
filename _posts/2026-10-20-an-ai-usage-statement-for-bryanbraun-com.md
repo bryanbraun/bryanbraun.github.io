@@ -18,7 +18,7 @@ About two-thirds of the way through a long (and fairly insightful) blog post, I 
 
 And the thing is, I didn't feel indifferent or even disappointed, as I might have predicted. I felt **betrayed**.
 
-For somebody who considers themselves open-minded—even optimistic—towards the development of AI, I didn't know where this feeling was coming from. I have theories... maybe it has something to do with [the social contract between the writer and the reader](the social contract between writer and reader). Whatever it is, I didn't want anyone who was reading my blog (hi mom 👋) to feel the same thing.
+For somebody who considers themselves open-minded—even optimistic—towards the development of AI, I didn't know where this feeling was coming from. I have theories... maybe it has something to do with the social contract between the writer and the reader. Whatever it is, I didn't want anyone who was reading my blog (hi mom 👋) to feel the same thing.
 
 So for the sake of transparency, here is my AI usage statement:
 
